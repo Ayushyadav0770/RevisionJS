@@ -42,8 +42,63 @@
 // naam = "ayush";
 // let naam = "ayush";
 
-// ==================================== Primitive Data types ======================================
-// Primitive data types are basic values that store a single peice of data directly, they are immutable.
-// Number,boolean,String,undefined,null,BigInt.
-// Non Primitive data types store complex values and can store multiple collection of data.
-// Array,objects,Function.
+
+// ======================== Data Types in JS =======================================
+
+// There are 2 types of data types **Primitive and Reference Type (Non-primitive type).**
+
+// ### Primitive Data Types
+
+// Primitive data type is a simple value that is stored directly in memory, when you copy it you get a seperate copy changing one does not affect other
+// For ex:- You have box 1 = 10; you create another box 2 = box1;
+
+//                Now if you update box 2 = 20; so it will not affect other means box 1 will be still 10.
+
+// ### Non-Primitive Data type
+
+// Non primitive data type is a value that is stored as a reference, so when you copy it does not create a seperate copy it share the same reference(connection), changing one also affect other.
+
+// let obj1 = { name: "Ayush" };
+// let obj2 = obj1;
+
+// [obj2.name](http://obj2.name/) = "Rahul";
+
+// console.log([obj1.name](http://obj1.name/)); // Rahul 😲
+
+// > “Dynamic Typing:- Js does not include static typing JS has dynamic typing which means you can change the data because of dynamic data types”.
+// > 
+
+// ### 🔁 Type Coercion (Auto-Conversion)
+
+// JavaScript auto-converts types in some operations:
+
+// If you have + operator and operand has a string than number will be converted to string.
+
+// If you have string but the operator is - then string will be converted to number.
+
+// "5" + 1 // "51" → number converted to string
+// "5" - 1 // 4 → string converted to number
+// true + 1 // 2
+// null + 1 // 1
+// undefined + 1 // NaN
+
+// ### 🔦 Truthy and Falsy Values
+
+// ***Falsy values:***
+// false , 0 , "" , null , undefined , NaN
+
+// ***Everything else is truthy, including:***
+// "0" , "false" , [] , {} , function(){}
+// Example:
+
+// if ("0") {
+// console.log("Runs"); // "0" is a non-empty string = truthy
+// }
+
+// ### 🧪 NaN – Not a Number
+
+// ***typeof NaN // "number”***
+
+// Even though it means “Not a Number”, NaN is actually of type number .
+// This is because operations like 0 / 0 or parseInt("abc") still produce a numeric result —
+// just an invalid one.
